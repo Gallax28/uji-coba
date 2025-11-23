@@ -1,0 +1,103 @@
+/* -------------------------------------- */
+/* Gaya Khusus Halaman Login */
+/* -------------------------------------- */
+.login-page {
+    background-image: url('Background.png'); 
+    background-size: cover;          /* Memastikan gambar menutupi seluruh layar */
+    background-position: center;     /* Memusatkan gambar */
+    background-repeat: no-repeat;    /* Mencegah gambar berulang */
+    background-attachment: fixed;    /* Memperbaiki gambar saat menggulir */
+
+    /* Aturan Flexbox untuk menengahkan konten login tetap dipertahankan */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: auto;
+    color: #ffffff;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 450px;
+    background-color: var(--spotify-dark-grey);
+    padding: 40px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.5);
+}
+
+.login-logo {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-logo i {
+    color: var(--spotify-green);
+    margin-right: 5px;
+}
+
+.login-container h2 {
+    margin-bottom: 25px;
+    font-size: 1.5em;
+    color: var(--white);
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #303030;
+    border-radius: 4px;
+    background-color: #424242;
+    color: var(--white);
+    font-size: 1em;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: var(--spotify-green);
+    color: var(--spotify-black);
+    border: none;
+    border-radius: 9999px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.login-btn:hover {
+    background-color: #1ed760;
+}
+
+.forgot-password {
+    display: block;
+    margin-top: 15px;
+    color: var(--spotify-text-color);
+    font-size: 0.9em;
+    transition: color 0.2s;
+}
+
+.forgot-password:hover {
+    color: var(--white);
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ffffff;
+    margin: 30px 0;
+}
+
+.signup-text {
+    color: var(--spotify-text-color);
+}
+
+.signup-text a {
+    color: var(--white);
+    font-weight: bold;
+}
